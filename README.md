@@ -7,9 +7,11 @@
 One line. One excuse. One temporary quick fix that production can no longer
 live without.
 
-> I meant to delete that temporary retry loop, but three services quietly built on its timing bug — now it isn't technical debt, it's load-bearing, and removing it takes production down.
+> I meant to delete that temporary retry loop, but billing, auth, and search quietly built on its timing bug — now it isn't technical debt, it's load-bearing, and removing it is the outage.
 
-184 characters, a single line, pure Python standard library.
+187 characters, a single line, pure Python standard library. `main.py`
+validates the gate (one line, 1–200 characters) before writing, so an
+over-long edit fails loudly instead of submitting a broken entry.
 
 ## Run
 
